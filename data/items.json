@@ -1,0 +1,42 @@
+[
+  {
+    "id": "item-1",
+    "name": "Aurora Desk Lamp",
+    "category": "Home Office",
+    "price": 79,
+    "stock": 14,
+    "status": "active",
+    "createdAt": "2026-05-18T09:00:00.000Z",
+    "updatedAt": "2026-05-20T10:30:00.000Z"
+  },
+  {
+    "id": "item-2",
+    "name": "Nimbus Keyboard",
+    "category": "Accessories",
+    "price": 119,
+    "stock": 8,
+    "status": "draft",
+    "createdAt": "2026-05-19T11:15:00.000Z",
+    "updatedAt": "2026-05-21T12:30:00.000Z"
+  },
+  {
+    "id": "item-3",
+    "name": "Studio Headphones",
+    "category": "Audio",
+    "price": 189,
+    "stock": 22,
+    "status": "active",
+    "createdAt": "2026-05-20T14:20:00.000Z",
+    "updatedAt": "2026-05-22T08:40:00.000Z"
+  },
+  {
+    "id": "item-4",
+    "name": "Orbit Desk Mat",
+    "category": "Workspace",
+    "price": 34,
+    "stock": 31,
+    "status": "archived",
+    "createdAt": "2026-05-21T16:10:00.000Z",
+    "updatedAt": "2026-05-23T07:05:00.000Z"
+  }
+]
